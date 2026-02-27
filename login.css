@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6e6e6; /* رمادي فاتح */
+    margin: 0;
+    padding: 0;
+    background-image: url('images/background.jpg');
+    background-size: cover; 
+    background-repeat: no-repeat;
+    
+}
+
+
+
+.login-table {
+    margin: 50px auto;
+    background-color: #fff;
+    border-collapse: collapse;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    padding: 20px;
+    width: 900px;
+
+}
+
+.login-table th {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    font-size: 1.5em;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.login-table td {
+    padding: 10px;
+}
+
+.login-table .label-cell {
+    font-family: Arial, sans-serif;
+    text-align: center; /* push labels to the right side */
+    font-weight: bold;
+    width: 30%;
+}
+
+.login-table input[type="text"],
+.login-table input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.login-table input[type="submit"],
+.login-table input[type="reset"] {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+    margin-right: 5px;
+    
+}
+
+.login-table input[type="submit"]:hover,
+.login-table input[type="reset"]:hover {
+    background-color: #555;
+}
+
+.login-table .img {
+  
+    transition: transform 0.3s ease;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+a { font-family: Arial, sans-serif;
+    text-decoration: none;
+    font-weight: bold;
+    color: #444444; /* رمادي غامق */
+    
+}

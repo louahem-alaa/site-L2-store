@@ -1,0 +1,147 @@
+/* ---------- إعداد عام للصفحة ---------- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6e6e6; /* رمادي فاتح */
+    margin: 0;
+    padding: 0;
+    
+}
+
+/* ---------- تصميم الجداول ---------- */
+table {
+    background-color: #ffffff; /* أبيض */
+    border-collapse: collapse;
+    margin: 20px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    width: 1000px;
+    
+}
+.index_table{
+
+
+
+    background-color: #ffffff; /* أبيض */
+    border-collapse: collapse;
+    margin: 20px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    width: 100%;
+    
+
+
+
+}
+
+/* تنسيق خلايا الأسعار داخل الصف */
+.price-row td {
+    text-align: center;
+    font-weight: bold;
+    color: #333333; /* رمادي غامق */
+}
+
+/* ---------- رؤوس الجداول ---------- */
+th {
+    background-color: #333333; /* أسود تقريبًا */
+    color: white;
+    padding: 15px;
+    font-size: 1.5em;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+/* ---------- خلايا الجدول ---------- */
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc; /* رمادي متوسط */
+}
+
+/* ---------- مدخلات النماذج ---------- */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #aaa; /* رمادي متوسط */
+    border-radius: 5px;
+    box-sizing: border-box;
+    background-color: #f9f9f9; /* أبيض تقريبًا */
+}
+
+/* ---------- أزرار النماذج ---------- */
+input[type="submit"],
+input[type="reset"] {
+    background-color: #444444; /* رمادي غامق */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #222222; /* أسود غامق */
+}
+
+/* ---------- تنسيق الصور ---------- */
+img {
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.command-img {
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* ---------- روابط ---------- */
+a {
+    text-decoration: none;
+    color: #444444; /* رمادي غامق */
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #000000; /* أسود */
+}
+
+/* ---------- عنوان المتجر ---------- */
+td[colspan="4"], td[colspan="5"] {
+    text-align: center;
+    font-weight: bold;
+    background-color: #dcdcdc; /* رمادي فاتح */
+    padding: 10px;
+}
+
+/* ---------- أقسام المنتجات ---------- */
+td[colspan="5"] {
+    font-size: 1.2em;
+    background-color: #f0f0f0; /* رمادي أبيض */
+}
+
+
+
+
+
+
+
+
+
+
